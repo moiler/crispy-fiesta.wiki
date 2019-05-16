@@ -1,3 +1,3 @@
 Welcome to the crispy-fiesta wiki!
 
-[More information](moreinformation)
+[More information](more information)
